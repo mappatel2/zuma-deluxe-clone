@@ -1,4 +1,0 @@
-repository "Zuma_Deluxe/Zuma_Deluxe@13469509928105@cloud"
-  path "/"
-    br "/main"
-    co "/main"
