@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5849797759132197457
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8540406237216215712}
+  - component: {fileID: 7063847950450803635}
+  m_Layer: 0
+  m_Name: Path_1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8540406237216215712
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5849797759132197457}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7063847950450803635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5849797759132197457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e5ac92bc18f545cc84cd886ece82b4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  editorData:
+    _bezierPath:
+      points:
+      - {x: 9.580372, y: -6.60161, z: 0}
+      - {x: 9.577347, y: -3.674539, z: 0}
+      - {x: 8.960802, y: 3.892436, z: 0}
+      - {x: 8.952479, y: 4.4018226, z: 0}
+      - {x: 8.915261, y: 4.9457664, z: 0}
+      - {x: 8.598815, y: 5.0443316, z: 0}
+      - {x: 8.27603, y: 5.0853705, z: 0}
+      - {x: 7.898483, y: 4.9976425, z: 0}
+      - {x: 7.659851, y: 4.8679514, z: 0}
+      - {x: 7.5975995, y: 4.375125, z: 0}
+      - {x: 7.5950184, y: 4.2506127, z: 0}
+      - {x: 8.088776, y: -3.360866, z: 0}
+      - {x: 8.111778, y: -4.196643, z: 0}
+      - {x: 8.092072, y: -4.5664864, z: 0}
+      - {x: 7.845275, y: -4.8777633, z: 0}
+      - {x: 7.420775, y: -4.9343634, z: 0}
+      - {x: 7.038725, y: -4.9060636, z: 0}
+      - {x: 6.6495996, y: -4.6301384, z: 0}
+      - {x: 6.593, y: -4.233938, z: 0}
+      - {x: 6.49883, y: -3.6223087, z: 0}
+      - {x: 6.0403523, y: 3.9126, z: 0}
+      - {x: 5.9984756, y: 4.401163, z: 0}
+      - {x: 5.8729663, y: 4.9515185, z: 0}
+      - {x: 5.2400384, y: 5.250968, z: 0}
+      - {x: 4.7160015, y: 5.2441626, z: 0}
+      - {x: 4.294049, y: 5.2237453, z: 0}
+      - {x: -4.6108975, y: 4.727364, z: 0}
+      - {x: -5.760971, y: 4.505191, z: 0}
+      - {x: -6.9389687, y: 4.3213005, z: 0}
+      - {x: -8.057507, y: 3.7399166, z: 0}
+      - {x: -8.688435, y: 2.4272153, z: 0}
+      - {x: -9.368023, y: 1.1595197, z: 0}
+      - {x: -9.099234, y: -0.4047011, z: 0}
+      - {x: -8.701503, y: -1.40201, z: 0}
+      - {x: -8.528743, y: -1.8352067, z: 0}
+      - {x: -7.640654, y: -3.068394, z: 0}
+      - {x: -5.5822887, y: -4.0773964, z: 0}
+      - {x: -2.520425, y: -5.255738, z: 0}
+      - {x: 1.9113519, y: -5.1558056, z: 0}
+      - {x: 2.5209165, y: -5.0921617, z: 0}
+      - {x: 2.9807658, y: -5.0099764, z: 0}
+      - {x: 3.4765854, y: -4.6502643, z: 0}
+      - {x: 3.4960291, y: -4.066948, z: 0}
+      - {x: 3.4474196, y: -3.6002944, z: 0}
+      - {x: 3.1946492, y: -3.153085, z: 0}
+      - {x: 2.3780057, y: -2.9100363, z: 0}
+      - {x: 1.9569687, y: -2.937103, z: 0}
+      - {x: -3.695571, y: -3.043514, z: 0}
+      - {x: -6.016259, y: -1.8377936, z: 0}
+      - {x: -7.4287553, y: -0.8990313, z: 0}
+      - {x: -7.4514904, y: 1.3638308, z: 0}
+      - {x: -6.9948926, y: 2.0876088, z: 0}
+      - {x: -6.007573, y: 3.6886463, z: 0}
+      - {x: -2.0592585, y: 3.6541555, z: 0}
+      - {x: -2.057829, y: 3.6000676, z: 0}
+      isClosed: 0
+      space: 1
+      controlMode: 2
+      autoControlLength: 0.3
+      boundsUpToDate: 0
+      bounds:
+        m_Center: {x: 0.0059309006, y: 0.53917503, z: -0.38431787}
+        m_Extent: {x: 4.3560147, y: 1.1715543, z: 2.666067}
+      perAnchorNormalsAngle:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      globalNormalsAngle: 69
+      flipNormals: 0
+    vertexPathUpToDate: 0
+    vertexPathMaxAngleError: 0.3
+    vertexPathMinVertexSpacing: 0
+    showTransformTool: 1
+    showPathBounds: 0
+    showPerSegmentBounds: 0
+    displayAnchorPoints: 1
+    displayControlPoints: 1
+    bezierHandleScale: 1
+    globalDisplaySettingsFoldout: 1
+    keepConstantHandleSize: 0
+    showNormalsInVertexMode: 0
+    showBezierPathInVertexMode: 0
+    showDisplayOptions: 1
+    showPathOptions: 1
+    showVertexPathDisplayOptions: 1
+    showVertexPathOptions: 1
+    showNormals: 1
+    showNormalsHelpInfo: 0
+    tabIndex: 0
+  initialized: 1

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b9ebeb6394728149b70a23d6717a856, type: 3}
+  m_Name: Ball_Prefab_Data
+  m_EditorClassIdentifier: 
+  ballDataArr:
+  - type: 0
+    colorDescriptor: {r: 0.83921576, g: 0.3254902, b: 0.3529412, a: 1}
+  - type: 1
+    colorDescriptor: {r: 0.3803922, g: 0.7372549, b: 0.8980393, a: 1}
+  - type: 2
+    colorDescriptor: {r: 0.38431376, g: 0.8862746, b: 0.62352943, a: 1}
+  - type: 3
+    colorDescriptor: {r: 0.80392164, g: 0.8941177, b: 0.4784314, a: 1}
